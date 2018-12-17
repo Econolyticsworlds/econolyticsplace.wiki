@@ -44,5 +44,5 @@ Reporting skills
 Structured query language
 Communication skills
 
-Now the question may come in your mind that, How to Hire a Data Scientist. You can hire them as a freelancer, part-time and as a full-time data analyst from online portal ‘Econolytics’. You will get a lot of data analyst, data scientist etc. as per your requirement for business.
+Now the question may come in your mind that, How to ************. You can hire them as a freelancer, part-time and as a full-time data analyst from online portal ‘Econolytics’. You will get a lot of data analyst, data scientist etc. as per your requirement for business.
 
